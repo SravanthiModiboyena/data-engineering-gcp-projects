@@ -1,0 +1,3 @@
+database,tableName,isTemporary
+default,ecommerce_orders,false
+default,orders_delta,false

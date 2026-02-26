@@ -1,0 +1,5 @@
+order_id,product,price,quantity,total_amount
+1,Laptop,70000,2,140000
+2,Phone,30000,1,30000
+3,Headphones,2000,3,6000
+4,Monitor,15000,1,15000
